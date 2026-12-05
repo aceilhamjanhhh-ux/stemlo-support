@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stemlo — Offline Vocal &amp; Stem Separator Support</title>
+  <style>
+    :root {
+      --bg: #F6F4EF;
+      --surface: #FFFFFF;
+      --text: #1B1A18;
+      --muted: #66635D;
+      --accent: #D64B32;
+      --border: rgba(27, 26, 24, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #131211;
+        --surface: #1D1B19;
+        --text: #F4F1EC;
+        --muted: #A19C94;
+        --accent: #E46A42;
+        --border: rgba(255, 255, 255, 0.09);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 72px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 36px 28px;
+    }
+    .brand {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 32px; letter-spacing: -0.02em; }
+    .subtitle { color: var(--muted); font-size: 16px; margin-bottom: 28px; }
+    h2 { margin: 28px 0 10px; font-size: 18px; letter-spacing: -0.01em; }
+    p, li { font-size: 15px; }
+    .faq { border-top: 1px solid var(--border); padding-top: 16px; margin-top: 16px; }
+    .faq h3 { margin: 0 0 6px; font-size: 16px; }
+    .faq p { margin: 0; color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .links { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 24px; }
+    .pill {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .pill.primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: transparent;
+    }
+    footer {
+      max-width: 720px;
+      margin: 22px auto 0;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">Stemlo for iPhone</div>
+    <h1>Support &amp; FAQ</h1>
+    <p class="subtitle">100% offline vocal, instrumental, and 4-stem music separation powered locally on your iPhone.</p>
+
+    <div class="faq">
+      <h3>Does Stemlo upload my songs or videos to the cloud?</h3>
+      <p>No. Every vocal, instrumental, drum, bass, and other stem is separated locally on your iPhone GPU. Your media never leaves your device.</p>
+    </div>
+
+    <div class="faq">
+      <h3>What audio and video formats are supported?</h3>
+      <p>You can import local audio files (MP3, M4A, WAV, FLAC, AIFF, CAF) from the Files app, or local videos and screen recordings directly from your Photos library.</p>
+    </div>
+
+    <div class="faq">
+      <h3>How do I restore my Stemlo Pro purchase or manage my subscription?</h3>
+      <p>Open <strong>Settings</strong> inside Stemlo and tap <strong>Restore Purchases</strong> or <strong>Manage Subscription</strong>. Subscriptions are billed through your Apple ID and can be canceled anytime in iPhone Settings.</p>
+    </div>
+
+    <div class="faq">
+      <h3>How do I free up storage used by separated tracks?</h3>
+      <p>Long-press any track on the Home screen to delete it, or open <strong>Settings &rarr; Local Storage &rarr; Clear All Local Projects</strong>.</p>
+    </div>
+
+    <div class="links">
+      <a class="pill primary" href="https://github.com/aceilhamjanhhh-ux/stemlo-support/issues">Contact Support</a>
+      <a class="pill" href="./privacy.html">Privacy Policy</a>
+      <a class="pill" href="./terms.html">Terms of Use</a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Stemlo &nbsp;&middot;&nbsp;
+    <a href="./privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp;
+    <a href="./terms.html">Terms of Use</a>
+  </footer>
+</body>
+</html>
